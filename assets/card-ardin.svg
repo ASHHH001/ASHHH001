@@ -8,10 +8,10 @@
 <rect x="28" y="28" width="56" height="56" rx="14" fill="url(#g)"/>
 <text x="56" y="66" font-size="28" text-anchor="middle" fill="#fff">◆</text>
 <text x="100" y="52" font-size="24" font-weight="800" fill="#ffffff">Site ARDIN</text>
-<text x="100" y="77" font-size="15" font-weight="600" fill="#7fd4ff">Site web</text>
+<text x="100" y="77" font-size="15" font-weight="600" fill="#7fd4ff">Architecture &amp; Design · Paris · Genève</text>
 <circle class="p" cx="482" cy="44" r="6" fill="#28c840"/>
-<text x="470" y="49" font-size="12" fill="#6f8fb8" text-anchor="end">Livré</text>
-<text x="28" y="130" font-size="16" fill="#cfe2ff">Site moderne, responsive et optimisé SEO</text>
+<text x="470" y="49" font-size="12" fill="#6f8fb8" text-anchor="end">En ligne</text>
+<text x="28" y="130" font-size="16" fill="#cfe2ff">Site vitrine d'un studio d'architecture haut de gamme</text>
 <rect x="28" y="152" width="464" height="1" fill="#ffffff" fill-opacity="0.08"/>
 <text x="28" y="180" font-size="12" fill="#4f6a90" letter-spacing="2">FONCTIONNALITÉS</text>
 <rect x="28" y="196" width="155" height="28" rx="14" fill="#2a8cff" fill-opacity="0.15" stroke="#2a8cff" stroke-opacity="0.5"/><text x="106" y="215" font-size="13" fill="#e6f1ff" text-anchor="middle">Design sur mesure</text><rect x="193.2" y="196" width="102" height="28" rx="14" fill="#2a8cff" fill-opacity="0.15" stroke="#2a8cff" stroke-opacity="0.5"/><text x="244" y="215" font-size="13" fill="#e6f1ff" text-anchor="middle">Responsive</text><rect x="305.2" y="196" width="110" height="28" rx="14" fill="#2a8cff" fill-opacity="0.15" stroke="#2a8cff" stroke-opacity="0.5"/><text x="360" y="215" font-size="13" fill="#e6f1ff" text-anchor="middle">Performance</text>

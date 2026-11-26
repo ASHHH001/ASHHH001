@@ -51,20 +51,21 @@ const ash = {
       <p><sub>🔒 Projet client privé : aucune donnée, capture ni code source n'est publié.</sub></p>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/card-ardin.svg" alt="Site ARDIN" width="100%"/>
+      <a href="https://ashhh001.github.io/ardin-architecture/"><img src="./assets/card-ardin.svg" alt="Site ARDIN — cliquer pour ouvrir" width="100%"/></a>
       <h3>◆ Site ARDIN</h3>
       <p>
-        Conception et développement du site web ARDIN : un site moderne,
-        rapide et pensé mobile-first, avec une identité visuelle soignée.
+        Site vitrine d'un studio d'architecture et de design d'intérieur
+        (Paris · Genève) : résidences de prestige, intérieurs sur mesure
+        et conseil aux investisseurs.
       </p>
       <ul>
-        <li>🎨 Design sur mesure</li>
+        <li>🎨 Design haut de gamme sur mesure</li>
         <li>📱 100 % responsive</li>
-        <li>⚡ Optimisé performance & SEO</li>
+        <li>⚡ Site statique ultra-rapide, hébergé sur GitHub Pages</li>
       </ul>
       <p>
-        <!-- Tu peux remplacer par l'URL du site en ligne -->
-        <a href="https://github.com/ASHHH001/ardin-architecture"><img src="https://img.shields.io/badge/Voir_le_projet-1E6BFF?style=for-the-badge&logo=github&logoColor=white"/></a>
+        <a href="https://ashhh001.github.io/ardin-architecture/"><img src="https://img.shields.io/badge/▶_RUN-Voir_le_site_en_ligne-1E6BFF?style=for-the-badge"/></a>
+        <a href="https://github.com/ASHHH001/ardin-architecture"><img src="https://img.shields.io/badge/Code-030814?style=for-the-badge&logo=github&logoColor=white"/></a>
       </p>
     </td>
   </tr>
